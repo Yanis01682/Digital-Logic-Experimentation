@@ -1,0 +1,31 @@
+# Digital Logic Experimentation
+
+Course-related files for **Digital Logic Experimentation**, Tsinghua University, Spring 2026.
+
+This repository contains lab notes, exam practice notes, SystemVerilog snippets, and reference materials collected while taking the course.
+
+## Structure
+
+```text
+.
+├── assets/     # Images used by Markdown notes
+├── Exam/       # Past exams, solution notes, and Vivado/SV references
+├── Lectures/   # Course slides and hardware references
+├── 与非门电路测试/
+├── 点亮数码管/
+├── 四位全加器实验/
+├── 计数器实验/
+├── 串行密码锁实验/
+├── 示波器实验/
+└── 简单组合逻辑电路实验/
+```
+
+Most lab folders use the same simple naming convention:
+
+- `report.md`: lab report
+- `guide.pdf`: lab handout or exported course document
+- `slides.pptx`: lecture slides, when available
+
+## Notes
+
+The Markdown notes and code are for learning and review. Some PDFs and original exam materials may belong to the course staff or university; please respect the original copyright and course policies.

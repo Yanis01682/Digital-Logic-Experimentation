@@ -1,0 +1,58 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Vivado generated files
+*.jou
+*.log
+*.str
+*.pb
+*.wdb
+*.wcfg
+*.bit
+*.ltx
+*.dcp
+*.rpt
+*.rpx
+*.mmi
+*.mcs
+*.prm
+*.bin
+*.xml
+*.html
+
+# Vivado project generated directories
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+.Xil/
+
+# Temporary / backup
+tmp/
+temp/
+backup/
+backups/
+
+# Large generated archives
+*.zip
+*.7z
+*.rar
+
+# Large media files. GitHub rejects files over 100 MB in normal git pushes.
+*.mp4
+*.mov
+*.avi
+*.mkv
+
+# Keep PDFs by default because this repository currently uses them as course material.
+# If publishing publicly and you do not have redistribution rights, consider removing
+# or ignoring original course PDFs/videos before pushing.
+# *.pdf
