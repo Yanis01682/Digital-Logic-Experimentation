@@ -8,7 +8,7 @@ This repository contains lab notes, exam practice notes, SystemVerilog snippets,
 
 这是 2026 春清华大学 **数字逻辑实验** 课程相关资料整理。
 
-仓库包含实验报告、考试复习笔记、SystemVerilog 代码模板，以及课程期间整理的 Vivado 和板卡相关参考资料。部分 PDF、课件和原始题面可能属于课程组或学校，请遵守课程政策和版权要求。
+仓库包含实验报告、考试复习笔记、SystemVerilog 代码模板，以及课程期间整理的 Vivado 和板卡相关参考资料。
 
 ## Structure
 
